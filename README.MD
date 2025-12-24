@@ -10,10 +10,12 @@ A production-ready, high-performance arbitrage trading bot designed for Polymark
 
 This bot exploits temporary price inefficiencies in Polymarket where the sum of Yes and No shares is less than $1.00, creating guaranteed profit opportunities. The system is fully automated, requires minimal maintenance, and has been designed for professional trading operations.
 
-**Contact for Purchase:** [Telegram](https://t.me/itsthealephyouknowfromtwitter)
+# Purchase & Subscription
+
+**Website:** [https://polyarbot.sh1n.org](https://polyarbot.sh1n.org)
 
 **Pricing:**
-- **One-Time Purchase:** $25,000 (includes full source code + 1 year VPS hosting)
+- **Yearly Subscription:** $25,000/year (includes full source code + 1 year VPS hosting)
 - **Monthly License:** $5,000/month (includes updates and support)
 
 ---
@@ -252,7 +254,7 @@ Annual Profit: $7,650 × 365 = $2,792,250/year
 
 ### Return on Investment Analysis
 
-**One-Time Purchase ($25,000):**
+**Yearly Subscription ($25,000/year):**
 
 | Scenario | Monthly ROI | Annual ROI | Payback Period |
 |----------|-------------|------------|----------------|
@@ -466,7 +468,7 @@ dry_run = true  # Set to false for live trading
 
 ### Included Support
 
-**One-Time Purchase ($25,000):**
+**Yearly Subscription ($25,000/year):**
 - Full source code access
 - 1 year VPS hosting included
 - 3 months of email support
@@ -492,8 +494,8 @@ dry_run = true  # Set to false for live trading
 
 ### Pricing Options
 
-**Option 1: One-Time Purchase**
-- Price: $25,000
+**Option 1: Yearly Subscription**
+- Price: $25,000/year
 - Includes: Full source code + 1 year VPS hosting
 - Support: 3 months email support
 - Updates: Included for 1 year
@@ -504,15 +506,16 @@ dry_run = true  # Set to false for live trading
 - Support: Priority support included
 - Updates: Continuous updates and improvements
 
-### Contact for Purchase
+### Purchase & Subscription
 
-**Telegram:** [https://t.me/itsthealephyouknowfromtwitter](https://t.me/itsthealephyouknowfromtwitter)
+**Website:** [https://polyarbot.sh1n.org](https://polyarbot.sh1n.org)
 
-Please contact us via Telegram to discuss:
-- Purchase options
-- Custom requirements
-- Technical questions
-- Demo or trial arrangements
+Visit our website to:
+- Subscribe to monthly or yearly plans
+- Access your account dashboard
+- Manage your subscription
+- View server configuration and wallets
+- Track affiliate earnings
 
 ---
 
@@ -583,14 +586,12 @@ With the monthly license, updates are provided for API changes. With one-time pu
 
 ---
 
-## Contact & Purchase
+## Purchase & Subscription
 
-**For purchase inquiries, technical questions, or custom requirements:**
-
-**Telegram:** [https://t.me/itsthealephyouknowfromtwitter](https://t.me/itsthealephyouknowfromtwitter)
+**Website:** [https://polyarbot.sh1n.org](https://polyarbot.sh1n.org)
 
 **Pricing:**
-- One-Time Purchase: $25,000 (includes source code + 1 year VPS)
+- Yearly Subscription: $25,000/year (includes source code + 1 year VPS)
 - Monthly License: $5,000/month (includes updates and support)
 
 ---
@@ -620,12 +621,12 @@ This arbitrage trading bot represents a complete, production-ready solution for 
 
 The combination of high-speed execution, reliable infrastructure, and automated operation makes this an attractive solution for serious traders and investors.
 
-**Contact us today to discuss your requirements:**
+**Subscribe now to get started:**
 
-**Telegram:** [https://t.me/itsthealephyouknowfromtwitter](https://t.me/itsthealephyouknowfromtwitter)
+**Website:** [https://polyarbot.sh1n.org](https://polyarbot.sh1n.org)
 
 **Pricing:**
-- One-Time: $25,000 (source code + 1 year VPS)
+- Yearly: $25,000/year (source code + 1 year VPS)
 - Monthly: $5,000/month (updates + support)
 
 ---
